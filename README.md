@@ -1,8 +1,28 @@
-# Cw
+# Elec6259 – Web Safety for Elderly Users
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.1.2.
+This is a university group project aimed at helping elderly users navigate the web safely and confidently.
 
-## Development server
+The application provides clear, accessible learning material focused on common online safety issues such as creating strong passwords, recognising phishing attempts, and identifying online scams.
+
+## Features
+- Step-by-step written tutorials on web safety topics
+- Video tutorials designed for non-technical users
+- Interactive quizzes to reinforce learning
+- A sandbox-style game to practise recognising safe and unsafe online behaviour
+
+## Target Audience
+Elderly users with limited technical experience who want to use the internet more securely and independently.
+
+## Technology
+- Angular
+- HTML, CSS, TypeScript
+
+- This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.1.2.
+
+## Running the Project
+```bash
+npm install
+ng serve
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
 
