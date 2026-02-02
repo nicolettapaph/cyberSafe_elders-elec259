@@ -1,0 +1,66 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  padding: 24px 0 60px;
+  background: #fff9e3;
+  color: #002b5b;
+  font-family: "Georgia", serif;
+}
+
+h2 {
+  font-family: "Georgia", serif;
+  color: #002b5b;
+  font-weight: bold;
+  margin: 0 0 16px;
+}
+
+.tutorial-box {
+  background: linear-gradient(135deg, #fff9e3, #fdf6e4, #ffebc1);
+  border: 2.5px solid #002b5b;
+  border-radius: 15px;
+  padding: 20px;
+  width: min(720px, 92%);
+  margin: 0 auto 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.tutorial-box h2 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.tutorial-box p {
+  font-family: "Georgia", serif;
+  font-size: 1rem;
+  color: #333333;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.navigation {
+  text-align: center;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.navigation .btn {
+  font-family: "Georgia", serif;
+  background-color: #002b5b;
+  color: #fff9e3;
+  border: 2.5px solid #002b5b;
+  padding: 10px 24px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.navigation .btn:hover {
+  background-color: #fff9e3;
+  color: #002b5b;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}

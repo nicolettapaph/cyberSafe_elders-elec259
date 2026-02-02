@@ -1,0 +1,121 @@
+<div class="actions">
+    <button class="back" [routerLink]="'/'">Back To Home</button>
+    <button class="back" (click)="tncOpen = true">T & C</button>
+</div>
+<div [class]="recordLinkClick ? 'mailbox-container blur' : 'mailbox-container'">
+    <div class="header">
+        <div class="apple-icons">
+            <div class="icon red"></div>
+            <div class="icon yellow"></div>
+            <div class="icon green"></div>
+        </div>
+        <div class="mail-id">
+            <p>Email: exmaple&#x40;fakemail.com</p>
+        </div>
+        <div class="account">
+            <p>S</p>
+        </div>
+    </div>
+    <div class="mailbox">
+        <div class="left-panel">
+            <div class="heading"><h1>V-Box</h1></div>
+            <div class="newmail"><button>Create New Mail</button></div>
+            <div class="options">
+                <div class="option">
+                    <div class="option-name" style="color: var(--hover-button);">Inbox</div>
+                    <div class="option-number">{{mails.length}}</div>
+                </div>
+                <div class="option">
+                    <div class="option-name">Sent</div>
+                    <!-- <div class="option-number"></div> -->
+                </div>
+                <div class="option">
+                    <div class="option-name">Draft</div>
+                    <!-- <div class="option-number"></div> -->
+                </div>
+                <div class="option">
+                    <div class="option-name">Spam</div>
+                    <!-- <div class="option-number"></div> -->
+                </div>
+                <div class="option">
+                    <div class="option-name">Deleted</div>
+                    <!-- <div class="option-number"></div> -->
+                </div>
+                <div class="option">
+                    <div class="option-name">Others</div>
+                    <!-- <div class="option-number"></div> -->
+                </div>
+            </div>
+        </div>
+        <div class="center-panel">
+            <div class="search-container">
+                <div class="search">
+                    <p [contentEditable]="true" (input)="searchMail($event)">Search</p>
+                    <p class="fa fa-search"></p>
+                </div>
+            </div>
+            <div class="mails"> 
+                <div class="account" *ngFor="let mail of mails" (click)="selectedMail(mail)">
+                    <div class="account-logo">
+                        <div class="img-container"><img src="../../../assets/user-removebg-preview.png" alt=""></div>
+                    </div>
+                    <div class="account-info">
+                        <div class="account-name">
+                            <h3>{{mail['name']}}</h3>
+                        </div>
+                        <div class="mail-info">
+                            <p>{{mail['mailContent']}}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right-panel">
+            <div class="right-container" *ngIf="mailSelected">
+                <div class="header-right">
+                    <div class="account-details">
+                        <div class="account">
+                            <div class="logo">
+                                <img src="../../assets/user-removebg-preview.png">
+                            </div>
+                            <div class="name">
+                                <h3>{{selectedMailDetails['name']}} &lt;{{mailToDisplay['email']}}&gt;</h3>
+                            </div>
+                        </div>
+                        <div class="time">
+                            <p class="fa fa-reply" (click)="replyinitiated = true"></p>
+                            <p>{{mailToDisplay['time']}}</p>
+                        </div>
+                    </div>
+                    <div class="mail-info">
+                        <p><span *ngIf="replyinitiated && mailToDisplay['type'] == 'reply'">Re: </span>{{mailToDisplay['subject']}}</p>
+                    </div>
+                </div>
+                <div class="mail-body" *ngIf="!replyinitiated">
+                    <div class="generic">
+                        <p [innerHTML]="mailToDisplay['body']"></p>
+                    </div>
+                    <div class="links">
+                        <p *ngIf="mailToDisplay['type'] == 'rewards'" (click)="linkClicked()">{{mailToDisplay['link']}}</p>
+                        <a *ngIf="mailToDisplay['type'] == 'file'" href="../../../assets/{{mailToDisplay['link']}}" download>
+                            <button (click)="linkClicked()">{{mailToDisplay['link']}} <span class="fa fa-download"></span></button>
+                        </a>
+                        <a *ngIf="mailToDisplay['type'] == 'image'" (click)="linkClicked()" href="../../../assets/image.txt" download>
+                            <img src="../../../assets/house.jpg">
+                        </a>
+                    </div>
+                    <div class="closing">
+                        <p [innerHTML]="mailToDisplay['closing']"></p>
+                    </div>
+                </div>
+                <div class="edit-mail" *ngIf="replyinitiated && mailToDisplay['type'] == 'reply'" contenteditable="true" (input)="reccordRepliedMail($event)"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="overlay" *ngIf="recordLinkClick">
+    <app-details [type]="mailToDisplay['type']"></app-details>
+</div>
+<div class="overlay" *ngIf="tncOpen">
+    <app-tnc></app-tnc>
+</div>

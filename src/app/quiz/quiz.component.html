@@ -1,0 +1,57 @@
+<div class="start_btn"><button (click)="showWarningPopup()">Start Quiz</button></div>
+<div class="info_box" [ngClass]="showWarning ? 'activeInfo':''">
+    <div class="info-title"><span>Quiz Rules</span></div>
+    <div class="info-list">
+        <div class="info">1. There is a time limit of <span>{{TIMER_DURATION}}</span> seconds per each question.</div>
+        <div class="info">2. Once you select an answer, it cannot be changed.</div>
+        <div class="info">3. If time runs out, you won’t be able to select any option.</div>
+        <div class="info">4. Once the quiz starts, you must complete it.</div>
+    </div>
+    <div class="buttons">
+        <button class="quit" (click)="quit()">Exit Quiz</button>
+        <button class="restart" (click)="startQuiz()">Continue</button>
+    </div>
+</div>
+<div class="quiz_box" [ngClass]="isQuizStarted? 'activeQuiz':''">
+    <header>
+        <div class="title">CyberSafe Elders Quiz</div>
+        <div class="timer">
+            <div class="time_left_txt">Time Off</div>
+            <div class="timer_sec">{{remainingTime}}</div>
+        </div>
+        <div class="time_line" style="width: 550px;"></div>
+    </header>
+    <section *ngIf="isQuizStarted">
+        <div class="que_text"><span>{{currentQuestionNo+1}}. {{questionsList[currentQuestionNo].question}} </span></div>
+        <div class="option_list">
+            <div class="option" [ngClass]="{'disabled': isOptionSelected(questionsList[currentQuestionNo].options),
+                                            'correct':option.isSelected && option.isCorrect,
+                                            'incorrect':option.isSelected  && !option.isCorrect}"
+                (click)="selectOption(option)" *ngFor="let option of questionsList[currentQuestionNo].options">
+                <span>{{option.answer}}</span>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="total_que"><span>
+                <p>{{currentQuestionNo+1}}</p> of <p>{{questionsList.length}}</p> Questions
+            </span></div>
+        <button *ngIf="currentQuestionNo+1 == questionsList.length" class="next_btn show"
+            (click)="finish()">Finish</button>
+        <button *ngIf="currentQuestionNo+1 !== questionsList.length" class="next_btn show" (click)="nextQuestion()">Next
+            Question</button>
+    </footer>
+</div>
+<div class="result_box" [ngClass]="isQuizEnded?'activeResult':''">
+    <div class="icon">
+        <i class="fas fa-crown"></i>
+    </div>
+    <div class="complete_text">Congrats, the Quiz is complete!🎉</div>
+    <div class="score_text">
+        You answered <strong>{{correctAnswerCount}}</strong> out of <strong>{{questionsList.length}} </strong> questions correctly.
+    </div>
+    <div class="buttons">
+        <button class="restart" (click)="startQuiz()">Replay Quiz</button>
+        <button class="quit" (click)="quit()">Quit Quiz</button>
+    </div>
+</div>

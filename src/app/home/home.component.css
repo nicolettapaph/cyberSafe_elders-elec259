@@ -1,0 +1,194 @@
+/* General Styles */
+body {
+  font-family: 'Georgia', serif;
+    margin: 0;
+    background: #FFF9E3;
+    color:  #FFF9E3;
+  }
+  
+  .main-container {
+    background-color: #FFF9E3;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    
+  }
+  .login{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+  
+ /* Hero Section Positioning */
+.hero-section {
+  margin-top: 2%;
+  position: relative; /* Enable positioning within the section */
+  padding: 20px;
+  background: linear-gradient(135deg, #FFF9E3, #FDF6E4, #FFEBC1);
+  border-radius: 15px;
+  border: 2.5px solid #002B5B;
+  color: #002B5B;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover animation */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Default shadow */
+}
+.hero-section:hover {
+  transform: translateY(-5px) scale(1.02); /* Slight lift and scaling effect */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.12); /* Slightly different gradient on hover */
+}
+
+.hero-title {
+  font-family: 'Georgia', serif;
+  font-size: 4.2rem; /* Adjust font size to make it prominent */
+  font-weight: bold;
+  text-align: left; /* Align the entire title to the left */
+  line-height: 1; /* Adjust spacing between lines */
+  margin-bottom: 15px; /* Add some margin below the title */
+  color: #002B5B; /* Adjust color to match the design */
+}
+.hero-title-elders {
+  font-family: 'Georgia', serif;
+  display: inline-block; /* Makes 'Elders' start on the next line */
+  font-size: 4.2rem; /* Ensure font size matches 'CyberSafe' */
+  margin-left: 0;
+  color: #002B5B; /* Ensure consistent color */
+}
+
+/* Hero Buttons Styling */
+.hero-buttons {
+  position: absolute; /* Place buttons relative to the hero-section */
+  bottom: 40px; /* Distance from the bottom of the section */
+  left: 50px; /* Distance from the left of the section */
+  display: flex;
+  gap: 15px; /* Add spacing between buttons */
+}
+
+/* Button Styling */
+.hero-buttons button {
+  border-radius: 60px;
+  font-size: 16px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  width: 150px; /* Set the desired width of the buttons */
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.hero-buttons .p-button-primary {
+
+  font-family: 'Georgia', serif;
+  background-color: #002B5B;
+  color: #fff;
+}
+
+.hero-buttons .p-button-primary:hover {
+  background-color: #002B5B;
+}
+
+.hero-buttons .p-button-outlined {
+  font-family: 'Georgia', serif;
+  border: 2px solid #002B5B;
+  color: #002B5B;
+  background: transparent;
+}
+
+.hero-buttons .p-button-outlined:hover {
+  background-color: #eef1f6;
+  color: #002B5B;
+}
+
+/* Hero Content Styling */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Align content to the left */
+  justify-content: center; 
+  padding-left: 40px;
+  height: 300px; /* Ensure the content takes full height */
+}
+
+  .hero-image img {
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+ /* Container for the feature sections */
+.feature-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 40px; /* Ensures sections split the space */
+  align-items: center;
+  width: 100%; /* Ensures container takes full width */
+  margin: 20px 0;/* Adds some spacing around the section */
+  background-color: #FFF9E3;
+}
+
+/* Common styles for each feature box */
+.feature-box {
+  width: 33%; /* Decrease the width to make the sections narrower */
+  height: 300px; /* Increase the height to make the sections taller */
+  background: linear-gradient(135deg, #FFF9E3, #FDF6E4, #FFEBC1);
+  border-radius: 15px;
+  border: 2.5px solid #002B5B;
+  padding: 50px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+  display: flex; /* Aligns content within the box */
+  flex-direction: column; /* Ensures content stacks vertically */
+  justify-content: center; /* Centers content vertically */
+}
+
+/* Hover effect for each feature box */
+.feature-box:hover {
+  transform: translateY(-5px) scale(1.02); /* Adds a slight scaling effect */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.12); /* Subtle gradient on hover */
+}
+
+
+
+/* Styling for buttons */
+.feature-button {
+  width: 100%;
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Specific button colors */
+#section1 .feature-button {
+  font-family: 'Georgia', serif;
+  background-color: #002B5B; /* Blue for Section 1 */
+  color: white;
+}
+
+#section1 .feature-button:hover {
+  background-color: #002B5B; /* Darker Blue */
+}
+
+#section2 .feature-button {
+  font-family: 'Georgia', serif;
+  background-color: #002B5B; 
+  color: white;
+}
+
+#section2 .feature-button:hover {
+  background-color: #002B5B; 
+}
+
+/* Description Styling */
+.feature-description {
+  font-family: 'Georgia', serif;
+  font-size: 16px;
+  color: #555;
+  margin-top: 15px;
+  line-height: 1.6;
+}

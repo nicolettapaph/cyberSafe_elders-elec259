@@ -1,0 +1,83 @@
+/* General Styles */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  background-color: #f9fafc;
+  color: #333;
+}
+
+
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 20px;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #FFF9E3, #FDF6E4, #FFEBC1);
+  color: white;
+  border-radius: 12px;
+}
+
+.hero-content {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+}
+
+.hero-buttons button {
+  margin-right: 10px;
+}
+
+.hero-image img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* General Feature Section Styles */
+.feature-section {
+margin-top: 40px;
+padding: 20px;
+background-color: #f9f9f9;
+}
+
+/* Rectangle Box Styling */
+.rectangle-box {
+background-color: #ffffff;
+border: 1px solid #ddd;
+border-radius: 8px;
+padding: 20px;
+text-align: center;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rectangle-box:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Title Styling */
+.rectangle-title {
+font-size: 24px;
+color: #0078d7;
+margin-bottom: 10px;
+}
+
+/* Description Styling */
+.rectangle-description {
+font-size: 16px;
+color: #555;
+line-height: 1.6;
+}

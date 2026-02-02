@@ -1,0 +1,22 @@
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: var(--footer-bg, #0078d7);
+    color: var(--footer-text, #fff);
+}
+
+footer nav a {
+    color: var(--footer-link, #fff);
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+.high-contrast footer {
+    --footer-bg: #000;
+    --footer-text: #ffcc00;
+    --footer-link: #00ffcc;
+}

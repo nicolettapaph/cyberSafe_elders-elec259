@@ -1,0 +1,94 @@
+
+  
+  <section class="hero-section">
+    <p-toolbar class="hero-toolbar">
+      <ng-template #start>
+        <div class="flex items-center gap-2">
+          <p-button label="Home" text plain (click)="navigateToHome()"></p-button>
+        </div>
+      </ng-template>
+    </p-toolbar>
+    <div class="hero-content">
+      <h1>Tutorials</h1>
+      <p>Select a tutorial to start learning:</p>
+    </div>
+  </section>
+  
+
+<section class="tutorials-container">
+  <a class="tutorial-card tutorial-card1" routerLink="/tutorials/tutorial1">
+    <div class="card-top">
+      <span class="card-badge">01</span>
+      <span class="card-pill">Threat Basics</span>
+    </div>
+    <h3 class="card-title">Phishing</h3>
+    <p class="card-desc">Spot deceptive messages, fake login pages, and urgent requests.</p>
+    <div class="card-meta">
+      <span>8 mins</span>
+      <span>Beginner</span>
+    </div>
+  </a>
+  <a class="tutorial-card tutorial-card2" routerLink="/tutorials/tutorial2">
+    <div class="card-top">
+      <span class="card-badge">02</span>
+      <span class="card-pill">Account Safety</span>
+    </div>
+    <h3 class="card-title">Password Safety</h3>
+    <p class="card-desc">Build strong passwords and protect accounts with good habits.</p>
+    <div class="card-meta">
+      <span>10 mins</span>
+      <span>Beginner</span>
+    </div>
+  </a>
+  <a class="tutorial-card tutorial-card3" routerLink="/tutorials/tutorial3">
+    <div class="card-top">
+      <span class="card-badge">03</span>
+      <span class="card-pill">Web Smarts</span>
+    </div>
+    <h3 class="card-title">Fake Websites & Online Scams</h3>
+    <p class="card-desc">Check URLs, avoid clones, and recognize scam tactics.</p>
+    <div class="card-meta">
+      <span>12 mins</span>
+      <span>Intermediate</span>
+    </div>
+  </a>
+  <a class="tutorial-card tutorial-card4" routerLink="/tutorials/tutorial4">
+    <div class="card-top">
+      <span class="card-badge">04</span>
+      <span class="card-pill">Social Proof</span>
+    </div>
+    <h3 class="card-title">Social Media Scams</h3>
+    <p class="card-desc">Learn how scammers impersonate friends and brands.</p>
+    <div class="card-meta">
+      <span>9 mins</span>
+      <span>Intermediate</span>
+    </div>
+  </a>
+  <a class="tutorial-card tutorial-card5" routerLink="/tutorials/tutorial5">
+    <div class="card-top">
+      <span class="card-badge">05</span>
+      <span class="card-pill">Data Defense</span>
+    </div>
+    <h3 class="card-title">Protecting Personal Data</h3>
+    <p class="card-desc">Reduce data exposure and lock down sensitive info.</p>
+    <div class="card-meta">
+      <span>11 mins</span>
+      <span>Intermediate</span>
+    </div>
+  </a>
+  <a class="tutorial-card tutorial-card6" routerLink="/tutorials/tutorial6">
+    <div class="card-top">
+      <span class="card-badge">06</span>
+      <span class="card-pill">Inbox Hygiene</span>
+    </div>
+    <h3 class="card-title">Email Security</h3>
+    <p class="card-desc">Verify senders, spot spoofing, and avoid risky links.</p>
+    <div class="card-meta">
+      <span>7 mins</span>
+      <span>Beginner</span>
+    </div>
+  </a>
+</section>
+
+<!-- Nested route content -->
+<router-outlet></router-outlet>

@@ -1,0 +1,163 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  padding: 24px 0 60px;
+  background: #fff9e3;
+  color: #002b5b;
+  font-family: "Georgia", serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Georgia", serif;
+  color: #002b5b;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.hero-section {
+  position: relative;
+  max-width: 1000px;
+  margin: 16px auto 40px;
+  padding: 24px 28px 28px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #fff9e3, #fdf6e4, #ffebc1);
+  border: 2.5px solid #002b5b;
+  color: #002b5b;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.hero-toolbar {
+  background: transparent;
+  border: 0;
+}
+
+:host ::ng-deep .hero-toolbar .p-toolbar {
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: bold;
+}
+
+.hero-content p {
+  margin: 8px 0 0;
+  font-size: 1.1rem;
+  color: #01386e;
+}
+
+.tutorials-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10px 24px;
+}
+
+.tutorial-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 210px;
+  padding: 18px 20px 20px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #fff9e3, #fdf6e4, #ffebc1);
+  border: 2.5px solid #002b5b;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  animation: float-in 0.5s ease both;
+}
+
+.tutorial-card:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.tutorial-card:nth-child(1) { animation-delay: 0.04s; }
+.tutorial-card:nth-child(2) { animation-delay: 0.08s; }
+.tutorial-card:nth-child(3) { animation-delay: 0.12s; }
+.tutorial-card:nth-child(4) { animation-delay: 0.16s; }
+.tutorial-card:nth-child(5) { animation-delay: 0.2s; }
+.tutorial-card:nth-child(6) { animation-delay: 0.24s; }
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-badge {
+  font-weight: bold;
+  font-size: 0.95rem;
+  color: #002b5b;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #fff9e3;
+  border: 2px solid #002b5b;
+}
+
+.card-pill {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #002b5b;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #eef1f6;
+  border: 1px solid #002b5b;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.card-desc {
+  margin: 0;
+  color: #333333;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #01386e;
+}
+
+@keyframes float-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 720px) {
+  .tutorials-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-section {
+    margin: 12px 16px 28px;
+  }
+
+  .tutorials-container {
+    padding: 0 16px;
+  }
+}

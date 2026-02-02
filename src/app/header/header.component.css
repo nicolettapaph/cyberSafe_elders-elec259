@@ -1,0 +1,35 @@
+header {
+    background: var(--header-bg, #0078d7);
+    color: var(--header-text, #fff);
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+header p {
+    font-size: 1rem;
+    color: #ddd;
+}
+
+header button {
+    margin-top: 1rem;
+    background: #333;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+header button:hover {
+    background: #555;
+}
+
+.high-contrast header {
+    --header-bg: #000;
+    --header-text: #ffcc00;
+}

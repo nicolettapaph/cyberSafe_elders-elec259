@@ -1,0 +1,6 @@
+Wrong way there!!,
+This is an example of threating attacks in mail. This is where attackers threaten you and try to extract money or any other
+ransomware attack on you. Also you should not click on images like this because it may download malicious software or code.
+
+Remedy: Do not click on images directly without knowing the source. If you get such ransomware attack you should visit the
+nearest police station and get a complaint filed.

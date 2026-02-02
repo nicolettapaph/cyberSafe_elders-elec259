@@ -1,0 +1,212 @@
+[
+    {
+        "question": "What is phishing?",
+        "options": [
+            {
+                "answer": "A method of catching fish",
+                "isCorrect": false
+            },
+            {
+                "answer": "A technique used to steal personal information online",
+                "isCorrect": true
+            },
+            {
+                "answer": "A way to speed up your internet connection",
+                "isCorrect": false
+            },
+            {
+                "answer": "An online shopping tool",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Which of the following is a strong password?",
+        "options": [
+            {
+                "answer": "P@ssw0rd123!",
+                "isCorrect": true
+            },
+            {
+                "answer": "123456",
+                "isCorrect": false
+            },
+            {
+                "answer": "qwerty",
+                "isCorrect": false
+            },
+            {
+                "answer": "password",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How can you identify a fake website?",
+        "options": [
+            {
+                "answer": "By clicking all the links to test them",
+                "isCorrect": false
+            },
+            {
+                "answer": "By its bright and colorful design",
+                "isCorrect": false
+            },
+            {
+                "answer": "By checking the URL for typos or unusual names",
+                "isCorrect": true
+            },
+            {
+                "answer": "By trusting any website with an HTTPS link",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Why should you be careful with links shared on social media?",
+        "options": [
+            {
+                "answer": "They are always approved by social media platforms",
+                "isCorrect": false
+            },
+            {
+                "answer": "They help your account gain more followers",
+                "isCorrect": false
+            },
+            {
+                "answer": "They might lead to unsafe websites or scams",
+                "isCorrect": true
+            },
+            {
+                "answer": "They always contain useful information",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What personal information should you avoid sharing online?",
+        "options": [
+            {
+                "answer": "Your pet’s name",
+                "isCorrect": false
+            },
+            {
+                "answer": "Your home address and financial details",
+                "isCorrect": true
+            },
+            {
+                "answer": "Your favorite movie",
+                "isCorrect": false
+            },
+            {
+                "answer": "Your favorite hobby",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What should you do if you receive a suspicious email asking for your password?",
+        "options": [
+            {
+                "answer": "Ignore or delete the email",
+                "isCorrect": true
+            },
+            {
+                "answer": "Click all links in the email to confirm its authenticity",
+                "isCorrect": false
+            },
+            {
+                "answer": "Reply with your password",
+                "isCorrect": false
+            },
+            {
+                "answer": "Forward it to your entire contact list",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is a common sign of an online scam?",
+        "options": [
+            {
+                "answer": "Promises of free money or prizes",
+                "isCorrect": true
+            },
+            {
+                "answer": "An email from your friend",
+                "isCorrect": false
+            },
+            {
+                "answer": "A website with a professional layout",
+                "isCorrect": false
+            },
+            {
+                "answer": "An email without spelling errors",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How can you secure your email account?",
+        "options": [
+            {
+                "answer": "Use your birthdate as your password",
+                "isCorrect": false
+            },
+            {
+                "answer": "Use a strong password and enable two-factor authentication",
+                "isCorrect": true
+            },
+            {
+                "answer": "Share your password with a trusted family member",
+                "isCorrect": false
+            },
+            {
+                "answer": "Never log out of your email account",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What should you do before clicking a link in an email?",
+        "options": [
+            {
+                "answer": "Click it immediately to see where it leads",
+                "isCorrect": false
+            },
+            {
+                "answer": "Hover over it to check the URL",
+                "isCorrect": true
+            },
+            {
+                "answer": "Ignore the email completely",
+                "isCorrect": false
+            },
+            {
+                "answer": "Reply to the sender to confirm",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Why is it important to keep your personal data private?",
+        "options": [
+            {
+                "answer": "Because it’s required by the government",
+                "isCorrect": false
+            },
+            {
+                "answer": "Because it’s unimportant to others",
+                "isCorrect": false
+            },
+            {
+                "answer": "To prevent identity theft and fraud",
+                "isCorrect": true
+            },
+            {
+                "answer": "To avoid being contacted by online friends",
+                "isCorrect": false
+            }
+        ]
+    }
+]

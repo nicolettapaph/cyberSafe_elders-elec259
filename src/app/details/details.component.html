@@ -1,0 +1,24 @@
+<div class="wrapper">
+    <div class="close"><div class="icon" (click)="componentClose()">&#10005; Close</div></div>
+    <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52"><circle class="checkmark_circle" cx="26" cy="26" r="25" fill="none"/><path class="checkmark_check" fill="none" d="M14.1 14.1l23.8 23.8 m0,-23.8 l-23.8,23.8"/></svg>
+    <div class="details" *ngIf="type == 'rewards'">
+        <h4>You have clicked a malicious link.</h4><br>
+        <p>This is an example of hackers trying to threat your data residing in your PC from sending malicious links like these.</p>
+        <br><p>Remedy: Companies like Amazon never offer a lucky draw, and even if they do so everything is listed on their website.
+            Check their website out and then proceed on with the link.
+        </p>
+    </div>
+    <div class="details" *ngIf="type == 'file' || type == 'image'">
+        <h4>You have downloaded a malicious file.</h4><br>
+        <br><p>Have a look at the downloaded file</p>
+    </div>
+    <div class="details" *ngIf="type == 'reply'">
+        <h4>You were about to send the OTP.</h4><br>
+        <br><p>This is an example of attackers trying to access your secure area using the OTPs you have received. They trick you and get
+            the OTP from you.
+        </p>
+        <br><p>Remedy: Never share any kind of OTP with anyone who is not related to the bank. Always check the bank's official email ID and contact bank
+            or visit the nearest branch incase of such suspension situations.
+        </p>
+    </div>
+</div>

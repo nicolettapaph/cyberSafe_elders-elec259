@@ -1,0 +1,53 @@
+<div class="p-d-flex p-flex-column p-ai-center p-text-center p-shadow-2 p-p-4 p-mt-5"
+  >
+  <div class="main-container">
+    <div class="login">
+      <button class="Login" (click)="handleUserAuth()">{{userLoggedIn ? 'Logout' : 'Login / Sign up'}}</button>
+    </div>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          CyberSafe<br />
+          <span class="hero-title-elders">Elders</span>
+        </h1>
+        
+
+        <p>Empowering seniors to navigate the digital world safely and confidently</p>
+        <div class="hero-buttons">
+          <button pButton type="button" label="Quiz" class="p-button-rounded p-button-primary"
+            (click)="navigateToQuiz()"></button>
+          <button pButton type="button" label="Sandbox" class="p-button-rounded p-button-outlined" [routerLink]="'/vbox'"></button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="src/assets/OHYW2983.jpg" alt="Hero Design" />
+      </div>
+    </section>
+  </div>
+
+
+
+
+
+  <section class="feature-container">
+    <!-- Section 1: Tutorials -->
+    <div id="section1" class="feature-box">
+      <button pButton type="button" label="Tutorials" class="feature-button"
+        (click)="navigateToTutorials()"></button>
+      <p class="feature-description">
+        Learn how to protect your data and safely explore the digital world through guided tutorials.
+      </p>
+    </div>
+
+    <!-- Section 2: Secure Navigation -->
+    <div id="section2" class="feature-box">
+      <button pButton type="button" label="Resources" class="feature-button" (click)="navigateToResources()"></button>
+      <p class="feature-description">
+        Watch some short videos about threats in the digital world. <br>
+      </p>
+    </div>
+  </section>
+
+
+</div>
